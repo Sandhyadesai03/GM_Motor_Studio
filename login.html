@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW G 310 GS Accessories & Parts | Moto Care Productions</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome CSS CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- AOS Library CSS CDN -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+        }
+
+        .navbar-nav .nav-link {
+            position: relative;
+        }
+
+        .navbar-nav .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #ff8c00;
+            transition: width 0.3s ease;
+        }
+
+        .navbar-nav .nav-link:hover::after {
+            width: 100%;
+        }
+
+        img {
+            transition: transform 0.5s ease;
+        }
+
+        .card:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body class="bg-white">
+
+
+
+    
+<!-- Main Header / Search -->
+<header class="py-3 px-3" style="background-color: #000;" data-aos="fade-down" data-aos-duration="800">
+    <div class="container-fluid">
+        <div class="row align-items-center g-3">
+            <!-- Logo -->
+            <div class="col-lg-3 col-md-4 col-6">
+                <a href="#" class="navbar-brand text-decoration-none">
+                    <div class="fw-bold fs-3 text-white">
+                        <span style="color: #ff8c00;">GM MOTOR</span> STUDIO
+                        <div class="text-secondary" style="font-size: 9px; letter-spacing: 3px;">PRODUCTIONS</div>
+                    </div>
+                </a>
+            </div>
+            
+<!-- Search Box Bar with Redesigned Attractive Login Button -->
+<div class="col-lg-6 col-md-5 col-12 order-3 order-md-2">
+    <div class="input-group">
+
+        <select class="form-select bg-dark text-white border-secondary w-25 d-none d-lg-block"
+                onchange="if(this.value) window.location.href=this.value;"
+                style="background-color: #1a1a1a !important; cursor: pointer;">
+            <option selected disabled>All Categories</option>
+            <option value="bikes.html">Bikes</option>
+            <option value="accessories.html">Bike Accessories</option>
+            <option value="touring.html">Luggage & Touring</option>
+        </select>
+
+        <input type="text"
+               class="form-control bg-dark text-white border-secondary"
+               placeholder="Search For Products...">
+
+        <button class="btn text-white fw-bold"
+                style="background-color: #ff8c00;"
+                type="button">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <!-- Modern Sleek Outline & Glow Login Button -->
+        <a href="login.html" class="btn fw-bold px-3 py-2 ms-2 rounded-2 d-flex align-items-center text-decoration-none shadow-sm" 
+           style="background-color: transparent; border: 2px solid #ff8c00; color: #ff8c00; font-size: 14px; transition: all 0.3s ease;"
+           onmouseover="this.style.backgroundColor='#ff8c00'; this.style.color='#fff'; this.style.boxShadow='0 0 15px rgba(255, 140, 0, 0.5)';"
+           onmouseout="this.style.backgroundColor='transparent'; this.style.color='#ff8c00'; this.style.boxShadow='none';">
+            <i class="fa-solid fa-user me-1"></i> Login
+        </a>
+
+    </div>
+</div>
+
+        </div>
+    </div>
+</header>
+
+
+
+    <!-- Navigation Menu Bar -->
+    <nav class="navbar navbar-expand-lg border-top border-bottom border-dark py-0 position-relative bg-black"
+        data-aos="fade-down" data-aos-duration="1000">
+        <div class="container-fluid">
+            <!-- Home Button in Place of Dropdown -->
+            <div class="d-none d-lg-block">
+                <a class="btn text-white fw-bold rounded-0 py-2 px-4 shadow-none text-decoration-none d-inline-flex align-items-center"
+                    style="background-color: #ff8c00;" href="index.html">
+                    <i class="fa-solid fa-house-chimney me-2"></i> HOME
+                </a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler text-white border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <i class="fa-solid fa-bars fs-2"></i>
+            </button>
+
+            <!-- Navigation Links Centered -->
+            <div class="collapse navbar-collapse px-3 justify-content-center" id="navbarNav">
+                <ul class="navbar-nav mb-2 mb-lg-0 gap-lg-4">
+                    <li class="nav-item d-lg-none">
+                        <a class="nav-link text-white text-uppercase fw-medium" href="index.html"><i
+                                class="fa-solid fa-house-chimney me-2"></i>Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white text-uppercase fw-medium" href="bikes.html">BIKES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white text-uppercase fw-medium" href="accessories.html">BIKE ACCESSORIES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white text-uppercase fw-medium" href="touring.html">LUGGUAGE & TOURING</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Main Login Section with Background Image & Bootstrap Glassmorphism Utility Classes -->
+    <main class="py-5 flex-grow-1 d-flex align-items-center position-relative overflow-hidden" style="background: url('https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;">
+        
+        <!-- Dark Overlay for Contrast -->
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+
+        <div class="container position-relative z-1">
+            <div class="row justify-content-center">
+                <div class="col-12 col-sm-10 col-md-8 col-lg-6 col-xl-5">
+                    
+                    <!-- Bootstrap Glassmorphism: bg-opacity, backdrop-blur (via inline style as standard CSS alternative using utility classes context), border -->
+                    <div class="card rounded-4 border border-light border-opacity-25 p-4 p-md-5 bg-white bg-opacity-75 shadow-lg" data-aos="fade-up" data-aos-duration="1000" style="backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);">
+                        
+                        <h2 class="text-center fw-bold mb-4 text-dark fs-3" data-aos="fade-down" data-aos-delay="200">Login</h2>
+                        
+                        <form data-aos="fade-up" data-aos-delay="300">
+                            <!-- Email Input -->
+                            <div class="mb-3">
+                                <input type="email" class="form-control rounded-2 py-2 border-secondary bg-white bg-opacity-50 shadow-none" placeholder="Email Id" required>
+                            </div>
+                            
+                            <!-- Password Input -->
+                            <div class="mb-3">
+                                <input type="password" class="form-control rounded-2 py-2 border-secondary bg-white bg-opacity-50 shadow-none" placeholder="Password" required>
+                            </div>
+                            
+                            <!-- Remember Me & Forgot Password -->
+                            <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
+                                <div class="form-check">
+                                    <input type="checkbox" class="form-check-input rounded-1 shadow-none border-secondary" id="rememberMe" style="accent-color: #ff8c00; cursor: pointer;">
+                                    <label class="form-check-label text-dark small fw-medium" for="rememberMe" style="cursor: pointer;">Remember me</label>
+                                </div>
+                                <div>
+                                    <a href="#" class="text-decoration-none small text-dark fw-bold">Forgot Password?</a>
+                                </div>
+                            </div>
+                            
+                            <!-- Login Button -->
+<a href="index.html" class="btn text-white w-100 rounded-2 fw-bold py-2 mb-4 border-0 shadow text-decoration-none d-block" style="background-color: #ff8c00;">
+    Login
+</a>
+                            <!-- Sign Up Link -->
+                            <div class="text-center">
+                                <p class="text-dark small mb-0 fw-medium">
+                                    Don't Have an Account? 
+                                    <a href="#" class="text-decoration-none fw-bold ms-1" style="color: #cc7000;">Register Now</a>
+                                </p>
+                            </div>
+                        </form>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+<!-- Footer Section (Animation Removed) -->
+    <footer class="bg-black text-white pt-5 pb-4 border-top border-dark">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <!-- Col 1: Store Location & Hours -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="fw-bold fs-3 text-white mb-3">
+                        <span style="color: #ff8c00;">GM MOTOR</span> STUDIO
+                    </div>
+                    <div class="text-warning fw-bold small text-uppercase mb-3"
+                        style="color: #ff8c00 !important; letter-spacing: 1px;">Store Location & Hours</div>
+
+                    <p class="text-secondary small mb-2 d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-location-dot text-warning mt-1" style="color: #ff8c00 !important;"></i>
+                        <span>Chatrapati, Shivaji Rd, near Hotel Zayka, opp. BANK OF BARODA, Miraj, Maharashtra
+                            416410</span>
+                    </p>
+                    <p class="text-secondary small mb-2 d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-clock text-warning" style="color: #ff8c00 !important;"></i>
+                        <span>Open Daily: 10:00 AM - 8:00 PM (Sunday Closed)</span>
+                    </p>
+                    <p class="text-secondary small mb-3 d-flex align-items-center gap-2">
+                        <i class="fa-solid fa-phone text-warning" style="color: #ff8c00 !important;"></i>
+                        <span>In-store inquiries & expert fitting support ready</span>
+                    </p>
+
+                    <div class="d-flex gap-2 mt-3">
+                        <a href="#"
+                            class="btn btn-dark text-white rounded-circle d-flex align-items-center justify-content-center"
+                            style="width: 35px; height: 35px; background-color: #212529;"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"
+                            class="btn btn-dark text-white rounded-circle d-flex align-items-center justify-content-center"
+                            style="width: 35px; height: 35px; background-color: #212529;"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="#"
+                            class="btn btn-dark text-white rounded-circle d-flex align-items-center justify-content-center"
+                            style="width: 35px; height: 35px; background-color: #212529;"><i
+                                class="fa-brands fa-youtube"></i></a>
+                        <a href="#"
+                            class="btn btn-dark text-white rounded-circle d-flex align-items-center justify-content-center"
+                            style="width: 35px; height: 35px; background-color: #212529;"><i
+                                class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Contact Info -->
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3 text-warning" style="color: #ff8c00 !important; letter-spacing: 1px;">
+                        CONTACT INFO</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 small text-secondary">
+                        <li><i class="fa-solid fa-phone me-2 text-warning" style="color: #ff8c00 !important;"></i> 98906
+                            87680</li>
+                        <li><i class="fa-solid fa-envelope me-2 text-warning" style="color: #ff8c00 !important;"></i>
+                            info@gmmotorstudio.com</li>
+                        <li><i class="fa-solid fa-globe me-2 text-warning" style="color: #ff8c00 !important;"></i>
+                            www.gmmotorstudio.com</li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Categories -->
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3 text-warning" style="color: #ff8c00 !important; letter-spacing: 1px;">
+                        CATEGORIES</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 small">
+                        <li><a href="bikes.html" class="text-decoration-none text-secondary">Bikes</a></li>
+                        <li><a href="accessories.html" class="text-decoration-none text-secondary">Bike accessories</a>
+                        </li>
+                        <li><a href="touring.html" class="text-decoration-none text-secondary">Touring and luggage</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Find Us Here (Google Map Embed) -->
+                <div class="col-lg-4 col-md-6">
+                    <h6 class="fw-bold mb-3 text-warning" style="color: #ff8c00 !important; letter-spacing: 1px;">FIND
+                        US HERE</h6>
+                    <div class="rounded-3 overflow-hidden border border-secondary" style="height: 180px;">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3825.992643729906!2d74.6433!3d16.8277!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc1230000000001%3A0x0!2sMiraj%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1650000000000!5m2!1sen!2sin"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright & Policies -->
+            <div
+                class="border-top border-dark pt-3 d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small text-secondary">
+                <p class="m-0">© 2026 GM Motor Studio. All Rights Reserved.</p>
+                <div class="d-flex gap-3">
+                    <a href="#" class="text-decoration-none text-secondary">Privacy Policy</a>
+                    <span>•</span>
+                    <a href="#" class="text-decoration-none text-secondary">Terms of Service</a>
+                    <span>•</span>
+                    <a href="#" class="text-decoration-none text-secondary">Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            offset: 50
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Moto Care Productions</title>
+
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome CSS CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- AOS Library CSS CDN -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        .navbar-nav .nav-link {
+            position: relative;
+        }
+        .navbar-nav .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #ff8c00;
+            transition: width 0.3s ease;
+        }
+        .navbar-nav .nav-link:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body style="font-family: 'Poppins', sans-serif;" class="bg-light">
+
+   
+<!-- Main Header / Search -->
+<header class="py-3 px-3" style="background-color: #000;" data-aos="fade-down" data-aos-duration="800">
+    <div class="container-fluid">
+        <div class="row align-items-center g-3">
+            <!-- Logo -->
+            <div class="col-lg-3 col-md-4 col-6">
+                <a href="#" class="navbar-brand text-decoration-none">
+                    <div class="fw-bold fs-3 text-white">
+                        <span style="color: #ff8c00;">GM MOTOR</span> STUDIO
+                        <div class="text-secondary" style="font-size: 9px; letter-spacing: 3px;">PRODUCTIONS</div>
+                    </div>
+                </a>
+            </div>
+            
+<!-- Search Box Bar with Redesigned Attractive Login Button -->
+<div class="col-lg-6 col-md-5 col-12 order-3 order-md-2">
+    <div class="input-group">
+
+        <select class="form-select bg-dark text-white border-secondary w-25 d-none d-lg-block"
+                onchange="if(this.value) window.location.href=this.value;"
+                style="background-color: #1a1a1a !important; cursor: pointer;">
+            <option selected disabled>All Categories</option>
+            <option value="bikes.html">Bikes</option>
+            <option value="accessories.html">Bike Accessories</option>
+            <option value="touring.html">Luggage & Touring</option>
+        </select>
+
+        <input type="text"
+               class="form-control bg-dark text-white border-secondary"
+               placeholder="Search For Products...">
+
+        <button class="btn text-white fw-bold"
+                style="background-color: #ff8c00;"
+                type="button">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <!-- Modern Sleek Outline & Glow Login Button -->
+        <a href="login.html" class="btn fw-bold px-3 py-2 ms-2 rounded-2 d-flex align-items-center text-decoration-none shadow-sm" 
+           style="background-color: transparent; border: 2px solid #ff8c00; color: #ff8c00; font-size: 14px; transition: all 0.3s ease;"
+           onmouseover="this.style.backgroundColor='#ff8c00'; this.style.color='#fff'; this.style.boxShadow='0 0 15px rgba(255, 140, 0, 0.5)';"
+           onmouseout="this.style.backgroundColor='transparent'; this.style.color='#ff8c00'; this.style.boxShadow='none';">
+            <i class="fa-solid fa-user me-1"></i> Login
+        </a>
+
+    </div>
+</div>
+
+        </div>
+    </div>
+</header>
+
+
+    <!-- Navigation Menu Bar -->
+    <nav class="navbar navbar-expand-lg border-top border-bottom border-dark py-0 position-relative bg-black"
+        data-aos="fade-down" data-aos-duration="1000">
+        <div class="container-fluid">
+            <!-- Home Button -->
+            <div class="d-none d-lg-block">
+                <a class="btn text-white fw-bold rounded-0 py-2 px-4 shadow-none text-decoration-none d-inline-flex align-items-center"
+                    style="background-color: #ff8c00;" href="index.html">
+                    <i class="fa-solid fa-house-chimney me-2"></i> HOME
+                </a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler text-white border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fa-solid fa-bars fs-2"></i>
+            </button>
+
+            <!-- Navigation Links Centered -->
+            <div class="collapse navbar-collapse px-3 justify-content-center" id="navbarNav">
+                <ul class="navbar-nav mb-2 mb-lg-0 gap-lg-4">
+                    <li class="nav-item d-lg-none">
+                        <a class="nav-link text-white text-uppercase fw-medium" href="index.html"><i class="fa-solid fa-house-chimney me-2"></i>Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white text-uppercase fw-medium" href="bikes.html">BIKES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white text-uppercase fw-medium" href="accessories.html">BIKE ACCESSORIES</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white text-uppercase fw-medium" href="touring.html">LUGGUAGE & TOURING</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Checkout Section -->
+    <main class="container py-5 my-3" data-aos="fade-up" data-aos-duration="800">
+        <div class="row mb-4">
+            <div class="col-12">
+                <a href="cart.html" class="btn btn-outline-dark btn-sm rounded-pill px-3 text-decoration-none fw-semibold">
+                    <i class="fa-solid fa-arrow-left me-2"></i> Back to Cart
+                </a>
+                <h2 class="fw-bold text-dark mt-3"><i class="fa-solid fa-credit-card me-2" style="color: #ff8c00 !important;"></i> Secure Checkout</h2>
+                <p class="text-muted small">Complete your billing details to finalize your GM Motor Studio order.</p>
+            </div>
+        </div>
+
+        <form id="checkoutForm" onsubmit="handleOrderSubmission(event)">
+            <div class="row g-4">
+                <!-- Left: Billing & Shipping Information Form -->
+                <div class="col-lg-7">
+                    <div class="card border-0 rounded-4 shadow-sm bg-white p-4 p-md-4">
+                        <h4 class="fw-bold text-dark mb-4 pb-2 border-bottom">Billing Details</h4>
+                        
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold">First Name</label>
+                                <input type="text" class="form-control" required placeholder="Enter First Name">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold">Last Name</label>
+                                <input type="text" class="form-control" required placeholder="Last Name">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label small fw-bold">Email Address</label>
+                                <input type="email" class="form-control" required placeholder="Enter your email">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label small fw-bold">Phone Number</label>
+                                <input type="tel" class="form-control" required placeholder="+91 0000000000">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label small fw-bold">Street Address</label>
+                                <input type="text" class="form-control" required placeholder="House number, Street name">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold">City / Town</label>
+                                <input type="text" class="form-control" required placeholder="Enter city">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold">State / Province</label>
+                                <input type="text" class="form-control" required placeholder="Enter state">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small fw-bold">Postal Code</label>
+                                <input type="text" class="form-control" required placeholder="pincode">
+                            </div>
+                        </div>
+
+                        <h4 class="fw-bold text-dark mt-5 mb-3 pb-2 border-bottom">Payment Method</h4>
+                        <div class="d-flex flex-column gap-2">
+                            <div class="form-check p-3 border rounded-3 bg-light">
+                                <input class="form-check-input" type="radio" name="paymentMethod" id="cod" checked>
+                                <label class="form-check-label fw-semibold text-dark ms-2" for="cod">
+                                    Cash on Delivery (COD) <span class="text-muted fw-normal d-block small">Pay with cash upon delivery at your store or doorstep.</span>
+                                </label>
+                            </div>
+                            <div class="form-check p-3 border rounded-3 bg-light">
+                                <input class="form-check-input" type="radio" name="paymentMethod" id="online">
+                                <label class="form-check-label fw-semibold text-dark ms-2" for="online">
+                                    Online Payment / UPI <span class="text-muted fw-normal d-block small">Pay via secure gateway or instant UPI transfer.</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Dynamic Order Review Summary -->
+                <div class="col-lg-5">
+                    <div class="card border-0 rounded-4 shadow-lg bg-white p-4 sticky-top" style="top: 20px;">
+                        <h4 class="fw-bold text-dark mb-3 pb-2 border-bottom">Your Order</h4>
+                        
+                        <!-- Dynamic list of products loaded from cart storage -->
+                        <div id="checkoutProductsList" class="mb-3 overflow-auto" style="max-height: 250px;">
+                            <!-- Injected dynamically via JS -->
+                        </div>
+
+                        <div class="d-flex justify-content-between mb-2 text-muted small pt-3 border-top">
+                            <span>Subtotal</span>
+                            <span id="checkoutSubtotal" class="fw-semibold text-dark">₹ 0.00</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-3 text-muted small pb-3 border-bottom">
+                            <span>Shipping</span>
+                            <span class="text-success fw-semibold">FREE</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-4">
+                            <span class="fw-bold fs-5 text-dark">Total Amount</span>
+                            <span id="checkoutTotal" class="fw-bold fs-5" style="color: #ff8c00;">₹ 0.00</span>
+                        </div>
+
+                        <button type="submit" class="btn text-white fw-bold py-3 w-100 rounded-2 text-uppercase shadow-sm" style="background-color: #ff8c00;">
+                            Place Order Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="bg-black text-white pt-5 pb-4 border-top border-dark">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <!-- Col 1: Store Location & Hours -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="fw-bold fs-3 text-white mb-3">
+                        <span style="color: #ff8c00;">GM MOTOR</span> STUDIO
+                    </div>
+                    <div class="text-warning fw-bold small text-uppercase mb-3" style="color: #ff8c00 !important; letter-spacing: 1px;">Store Location & Hours</div>
+                    
+                    <p class="text-secondary small mb-2 d-flex align-items-start gap-2">
+                        <i class="fa-solid fa-location-dot text-warning mt-1" style="color: #ff8c00 !important;"></i>
+                        <span>Chatrapati, Shivaji Rd, near Hotel Zayka, opp. BANK OF BARODA, Miraj, Maharashtra 416410</span>
+                    </p>
+                    <p class="text-secondary small mb-2 d-flex align-items-center gap-2">
+                        <i class="fa-regular fa-clock text-warning" style="color: #ff8c00 !important;"></i>
+                        <span>Open Daily: 10:00 AM - 8:00 PM (Sunday Closed)</span>
+                    </p>
+                    <p class="text-secondary small mb-3 d-flex align-items-center gap-2">
+                        <i class="fa-solid fa-phone text-warning" style="color: #ff8c00 !important;"></i>
+                        <span>In-store inquiries & expert fitting support ready</span>
+                    </p>
+
+                    <div class="d-flex gap-2 mt-3">
+                        <a href="#" class="btn btn-dark text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 35px; height: 35px; background-color: #212529;"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="btn btn-dark text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 35px; height: 35px; background-color: #212529;"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="btn btn-dark text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 35px; height: 35px; background-color: #212529;"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" class="btn btn-dark text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 35px; height: 35px; background-color: #212529;"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Contact Info -->
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3 text-warning" style="color: #ff8c00 !important; letter-spacing: 1px;">CONTACT INFO</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 small text-secondary">
+                        <li><i class="fa-solid fa-phone me-2 text-warning" style="color: #ff8c00 !important;"></i> 98906 87680</li>
+                        <li><i class="fa-solid fa-envelope me-2 text-warning" style="color: #ff8c00 !important;"></i> info@gmmotorstudio.com</li>
+                        <li><i class="fa-solid fa-globe me-2 text-warning" style="color: #ff8c00 !important;"></i> www.gmmotorstudio.com</li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Categories -->
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="fw-bold mb-3 text-warning" style="color: #ff8c00 !important; letter-spacing: 1px;">CATEGORIES</h6>
+                    <ul class="list-unstyled d-flex flex-column gap-2 small">
+                        <li><a href="bikes.html" class="text-decoration-none text-secondary">Bikes</a></li>
+                        <li><a href="accessories.html" class="text-decoration-none text-secondary">Bike accessories</a></li>
+                        <li><a href="touring.html" class="text-decoration-none text-secondary">Touring and luggage</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Find Us Here (Google Map Embed) -->
+                <div class="col-lg-4 col-md-6">
+                    <h6 class="fw-bold mb-3 text-warning" style="color: #ff8c00 !important; letter-spacing: 1px;">FIND US HERE</h6>
+                    <div class="rounded-3 overflow-hidden border border-secondary" style="height: 180px;">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3825.992643729906!2d74.6433!3d16.8277!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc1230000000001%3A0x0!2sMiraj%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1650000000000!5m2!1sen!2sin" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright & Policies -->
+            <div class="border-top border-dark pt-3 d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small text-secondary">
+                <p class="m-0">© 2026 GM Motor Studio. All Rights Reserved.</p>
+                <div class="d-flex gap-3">
+                    <a href="#" class="text-decoration-none text-secondary">Privacy Policy</a>
+                    <span>•</span>
+                    <a href="#" class="text-decoration-none text-secondary">Terms of Service</a>
+                    <span>•</span>
+                    <a href="#" class="text-decoration-none text-secondary">Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Library JS CDN -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ once: true });
+
+        // Retrieve cart info stored in localStorage
+        const cart = JSON.parse(localStorage.getItem('gm_cart')) || [];
+
+        function loadCheckoutSummary() {
+            const listContainer = document.getElementById("checkoutProductsList");
+            const subtotalEl = document.getElementById("checkoutSubtotal");
+            const totalEl = document.getElementById("checkoutTotal");
+            const badgeEl = document.getElementById("headerCartBadge");
+
+            listContainer.innerHTML = "";
+            let subtotalAmount = 0;
+            let totalItemsCount = 0;
+
+            if (cart.length === 0) {
+                listContainer.innerHTML = `<p class="text-muted small text-center py-2">Your cart is empty.</p>`;
+                badgeEl.innerText = 0;
+                subtotalEl.innerText = "₹ 0.00";
+                totalEl.innerText = "₹ 0.00";
+                return;
+            }
+
+            cart.forEach(item => {
+                let numericPrice = parseFloat(item.price.replace(/[^\d.]/g, '')) || 0;
+                let itemTotal = numericPrice * item.quantity;
+                subtotalAmount += itemTotal;
+                totalItemsCount += item.quantity;
+
+                let rowItem = document.createElement("div");
+                rowItem.className = "d-flex align-items-center justify-content-between mb-3 pb-2 border-bottom";
+                rowItem.innerHTML = `
+                    <div class="d-flex align-items-center gap-2">
+                        <img src="${item.img}" class="rounded border" style="width: 45px; height: 45px; object-fit: contain;">
+                        <div>
+                            <h6 class="fw-bold text-dark small mb-0 text-truncate" style="max-width: 150px;">${item.name}</h6>
+                            <span class="text-muted" style="font-size: 11px;">Qty: ${item.quantity}</span>
+                        </div>
+                    </div>
+                    <span class="fw-semibold small text-dark">₹ ${itemTotal.toLocaleString('en-IN', {minimumFractionDigits: 2, maximumFractionDigits: 2})}</span>
+                `;
+                listContainer.appendChild(rowItem);
+            });
+
+            badgeEl.innerText = totalItemsCount;
+            subtotalEl.innerText = `₹ ${subtotalAmount.toLocaleString('en-IN', {minimumFractionDigits: 2, maximumFractionDigits: 2})}`;
+            totalEl.innerText = `₹ ${subtotalAmount.toLocaleString('en-IN', {minimumFractionDigits: 2, maximumFractionDigits: 2})}`;
+        }
+
+        function handleOrderSubmission(event) {
+            event.preventDefault();
+            alert("Order placed successfully! Thank you for shopping with GM Motor Studio.");
+            // Clear cart data after successful checkout
+            localStorage.removeItem('gm_cart');
+            window.location.href = "index.html";
+        }
+
+        // Initialize display on load
+        loadCheckoutSummary();
+    </script>
+</body>
+</html>
